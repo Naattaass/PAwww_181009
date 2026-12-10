@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 // identyfikator projektu
 $id_projektu = 'demo-sklep';
-$ver_projektu = 'v1.5';
+$ver_projektu = 'v1.6';
 
 // wybór widoku
 $idp_raw = $_GET['idp'] ?? '';

@@ -61,7 +61,8 @@ $tytul_strony = match (true) {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/style.css" />
+        <link rel="stylesheet" href="./css/style.css" />
+        <link rel="icon" type="image/x-icon" hfref="./img/favicon.ico" />
     <script src="./vendor/jquery-4.0.0.min.js" defer></script>
     <script src="./js/main.js" defer></script>
     <script src="./js/lab3.js" defer></script>
